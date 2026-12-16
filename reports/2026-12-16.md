@@ -20,20 +20,20 @@
 
 ## New strategy search (avg out-of-sample Sharpe, share of symbols beating buy-and-hold)
 - breakout(55,): Sharpe 0.14, beat B&H on 50%
-- trend(20, 100): Sharpe 0.13, beat B&H on 67%
-- meanrev(25, 55): Sharpe 0.09, beat B&H on 50%
-- meanrev(30, 60): Sharpe 0.06, beat B&H on 67%
-- trend(10, 50): Sharpe -0.05, beat B&H on 33%
+- trend(20, 100): Sharpe 0.10, beat B&H on 67%
+- meanrev(25, 55): Sharpe 0.06, beat B&H on 50%
+- meanrev(30, 60): Sharpe 0.05, beat B&H on 67%
+- trend(10, 50): Sharpe -0.07, beat B&H on 33%
 
 ## Stock research shortlist (fundamentals rank, NOT a buy recommendation)
 ```
                 pe    roe  rev_growth  earn_growth  debt_to_equity  score
 symbol                                                                   
-POLYCAB.NS  35.659  0.268       0.528        0.425           2.054   26.0
-BEL.NS      48.766  0.267       0.265        0.199           0.324   14.0
-HAL.NS      38.630  0.236       0.149        0.159           0.023   13.0
-ITC.NS      20.097  0.268       0.039       -0.188           0.683   13.0
-DIXON.NS    44.014  0.306       0.467       -0.451          18.377   11.0
+POLYCAB.NS  35.144  0.268       0.528        0.425           2.054   26.0
+BEL.NS      48.366  0.267       0.265        0.199           0.324   14.0
+HAL.NS      38.260  0.236       0.149        0.159           0.023   13.0
+ITC.NS      19.993  0.268       0.039       -0.188           0.683   13.0
+DIXON.NS    43.654  0.306       0.467       -0.451          18.377   11.0
 ```
 
 _Not financial advice. Paper results do not guarantee live results._
