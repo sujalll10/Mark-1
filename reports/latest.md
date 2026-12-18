@@ -1,4 +1,4 @@
-# Daily report - 2026-12-17
+# Daily report - 2026-12-18
 
 **Mode:** PAPER (no real money)
 **Equity:** 100,000 (+0.00% vs last run) | **Cash:** 100,000
@@ -19,21 +19,21 @@
 - No data yet
 
 ## New strategy search (avg out-of-sample Sharpe, share of symbols beating buy-and-hold)
-- trend(20, 100): Sharpe 0.16, beat B&H on 67%
 - breakout(55,): Sharpe 0.16, beat B&H on 50%
-- meanrev(25, 55): Sharpe 0.13, beat B&H on 50%
-- meanrev(30, 60): Sharpe 0.13, beat B&H on 67%
-- trend(10, 50): Sharpe -0.02, beat B&H on 33%
+- trend(20, 100): Sharpe 0.12, beat B&H on 67%
+- meanrev(25, 55): Sharpe 0.11, beat B&H on 50%
+- meanrev(30, 60): Sharpe 0.08, beat B&H on 67%
+- breakout(100,): Sharpe -0.05, beat B&H on 50%
 
 ## Stock research shortlist (fundamentals rank, NOT a buy recommendation)
 ```
                 pe    roe  rev_growth  earn_growth  debt_to_equity  score
 symbol                                                                   
-POLYCAB.NS  35.412  0.268       0.528        0.425           2.054   26.0
-BEL.NS      48.343  0.267       0.265        0.199           0.324   14.0
-HAL.NS      37.849  0.236       0.149        0.159           0.023   13.0
-ITC.NS      20.375  0.268       0.039       -0.188           0.683   13.0
-DIXON.NS    44.258  0.306       0.467       -0.451          18.377   11.0
+POLYCAB.NS  34.807  0.268       0.528        0.425           2.054   26.0
+BEL.NS      47.909  0.267       0.265        0.199           0.324   14.0
+HAL.NS      38.794  0.236       0.149        0.159           0.023   13.0
+ITC.NS      20.415  0.268       0.039       -0.188           0.683   13.0
+DIXON.NS    45.173  0.306       0.467       -0.451          18.377   11.0
 ```
 
 _Not financial advice. Paper results do not guarantee live results._
